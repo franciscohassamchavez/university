@@ -1,0 +1,72 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">TEORIA DE LA UTILIDAD</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">TEORIA DE LA UTILIDAD</div>
+    <div class="block">
+
+      <p>La teoría de la utilidad es un concepto que se utiliza en la economía y la teoría de la decisión para comprender cómo las personas toman decisiones cuando se enfrentan a opciones que implican trade-offs entre diferentes alternativas. Esta teoría se basa en la idea de que las personas buscan maximizar su utilidad o satisfacción al tomar decisiones racionales.</p>
+
+     <ul>
+  <li>Utilidad: La utilidad se refiere al grado de satisfacción o beneficio que una persona obtiene al consumir un bien o servicio o al tomar una decisión en particular.</li>
+  <li>Preferencias: Según la teoría de la utilidad, las personas tienen preferencias individuales que determinan sus elecciones. Estas preferencias pueden variar de una persona a otra.</li>
+  <li>Maximización de la utilidad: La teoría de la utilidad sugiere que las personas toman decisiones con el objetivo de maximizar su utilidad total. Esto implica elegir la opción que proporciona la mayor satisfacción o beneficio personal, dado ciertos recursos y restricciones.</li>
+  <li>Trade-offs: En la toma de decisiones, a menudo hay trade-offs, lo que significa que elegir una opción puede tener un costo en términos de renunciar a otra opción. La teoría de la utilidad ayuda a las personas a evaluar y comparar estos trade-offs.</li>
+</ul>
+
+
+
+
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+
+        ul {
+  list-style-type: disc; /* Tipo de marcador (punto) */
+  margin-left: 20px;     /* Margen izquierdo para alinear los puntos */
+  padding-left: 20px;    /* Espaciado izquierdo para alinear el texto */
+}
+
+/* Estilo para los elementos de la lista */
+li {
+  margin-bottom: 10px;  /* Espaciado entre elementos de la lista */
+}
+
+    </style>

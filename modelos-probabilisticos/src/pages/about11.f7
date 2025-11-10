@@ -1,0 +1,62 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">BUSINESS INTELLIGENCE</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">BUSINESS INTELLIGENCE</div>
+    <div class="block">
+
+      <p>El "Business Intelligence" (Inteligencia de Negocios) en el ámbito de gestión empresarial se refiere a un conjunto de tecnologías, procesos y herramientas que permiten a las empresas recopilar, analizar y presentar datos relevantes para tomar decisiones informadas. El objetivo principal del Business Intelligence es proporcionar información valiosa que ayude a las organizaciones a comprender mejor su desempeño, identificar tendencias, oportunidades y desafíos, y tomar decisiones estratégicas basadas en datos sólidos.</p>
+
+      <p>En términos más simples, el Business Intelligence implica la recopilación y el análisis de datos comerciales para obtener información que pueda utilizarse en la toma de decisiones. Esto puede incluir la generación de informes, el uso de tableros de control interactivos y el empleo de técnicas de análisis de datos avanzadas, como la minería de datos y el análisis predictivo.</p>
+
+      <p>El Business Intelligence ayuda a las empresas a optimizar sus operaciones, mejorar la eficiencia, identificar oportunidades de mercado, entender a sus clientes y competidores, y en última instancia, impulsar el crecimiento y la rentabilidad. Es una herramienta valiosa en la gestión empresarial moderna, ya que permite tomar decisiones basadas en evidencia en lugar de depender únicamente de la intuición.</p>
+
+
+
+
+<div class="container">
+        <div class="frame">
+            <img src="/bi.png" alt="Descripcion" width="800" height="600"/>
+        </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+    </style>

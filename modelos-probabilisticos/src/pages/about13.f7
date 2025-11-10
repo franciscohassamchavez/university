@@ -1,0 +1,74 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">MODELOS OCULTOS DE MARKOV</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">MODELOS OCULTOS DE MARKOV</div>
+    <div class="block">
+
+      <p>
+Los Modelos Ocultos de Markov (HMM, por sus siglas en inglés, Hidden Markov Models) son un tipo de modelo estadístico utilizado en diversas aplicaciones, como el procesamiento de señales, el reconocimiento de patrones, el procesamiento de lenguaje natural y la biología computacional, entre otros. Estos modelos son particularmente útiles cuando se trabaja con secuencias de datos donde las observaciones están relacionadas entre sí y se desea realizar inferencias sobre estados no observables que subyacen a esas observaciones.</p>
+
+     <ul>
+  <li>Estados Ocultos: Un HMM consta de un conjunto de estados ocultos. Estos estados representan situaciones, condiciones o estados que no se pueden observar directamente, pero que evolucionan a lo largo del tiempo. Los estados ocultos forman una cadena de Markov, lo que significa que la probabilidad de transición entre estados depende únicamente del estado actual y no de los estados anteriores.</li>
+  <li>Observaciones: Cada estado oculto está asociado con una distribución de probabilidad de observaciones. Las observaciones son datos o información que se puede medir o registrar directamente. Las transiciones entre estados ocultos generan secuencias de observaciones.</li>
+  <li>Matrices de Transición: Un HMM también incluye matrices de transición que especifican las probabilidades de cambiar de un estado oculto a otro. Estas probabilidades de transición caracterizan cómo evolucionan los estados ocultos a lo largo del tiempo.</li>
+  <li>Probabilidades Iniciales: Además de las matrices de transición, se especifican las probabilidades iniciales para cada estado oculto, que representan la probabilidad de comenzar en un estado particular al principio de la secuencia.</li>
+  <li>Decodificación: Uno de los principales usos de los HMM es la decodificación, que implica determinar la secuencia más probable de estados ocultos dadas las observaciones. Este proceso se realiza utilizando el algoritmo de Viterbi.</li>
+  <li>Aprendizaje: Los parámetros de un HMM, como las matrices de transición y las distribuciones de observaciones, se pueden estimar a partir de datos de entrenamiento utilizando técnicas de aprendizaje, como el algoritmo de Baum-Welch.</li>
+</ul>
+
+
+
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+
+        ul {
+  list-style-type: disc; /* Tipo de marcador (punto) */
+  margin-left: 20px;     /* Margen izquierdo para alinear los puntos */
+  padding-left: 20px;    /* Espaciado izquierdo para alinear el texto */
+}
+
+/* Estilo para los elementos de la lista */
+li {
+  margin-bottom: 10px;  /* Espaciado entre elementos de la lista */
+}
+
+    </style>

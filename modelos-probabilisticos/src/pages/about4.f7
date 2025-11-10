@@ -1,0 +1,88 @@
+
+<head>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dbe4e8;
+}
+
+.center {
+ text-align: center
+}
+
+</style>
+</head>
+
+<template>
+<div class="page" data-name="about4">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">APA</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">APA</div>
+    <div class="block">
+      <p>EL FORMATO APA DE SÉPTIMA EDICIÓN ES UN ESTILO DE CITACIÓN QUE SE UTILIZA EN TRABAJOS ACADÉMICOS Y CIENTÍFICOS PARA DAR CRÉDITO A LAS FUENTES UTILIZADAS. ESTA EDICIÓN SE COMENZÓ A UTILIZAR EN EL SEMESTRE DE PRIMAVERA DE 2020</p>
+
+      <h2 style="text-align:center">DIFERENCIAS ENTRE SEXTA Y SEPTIMA EDICION</h2>
+      <table>
+  <tr>
+   <th style="text-align:center">DESCRIPCÍON</th>
+	<th style="text-align:center">SEXTA</th>
+	<th style="text-align:center">SEPTIMA</th>
+  </tr>
+  <tr>
+    <td>Los libros y artículos de revistas extraídos exclusivamente de bases de datos de investigación sin DOI deben tratarse como fuentes impresas.</td>
+    <td>Gade, D. W. (2003). Lengua, identidad y paisaje scriptorial en Québec y Cataluña. Geographical Review, 93(4), 429-448. Recuperado de http://www.jstor.org/</td>
+    <td>Gade, D. W. (2003). Lengua, identidad y paisaje scriptorial en Québec y Cataluña. Geographical Review, 93(4), 429-448.</td>
+  </tr>
+  <tr>
+    <td>APA 6 permitía 7 nombres de autor en una entrada de referencia, mientras que APA 7 ahora permite hasta 20 nombres. Las fuentes con 21 autores o más, deben incluir los primeros 19 nombres y una elipsis seguida del último autor de la fuente.</td>
+    <td>Matsuda, W., Sonomura, T., Honma, S., Ohno, S., Goto, T., Hirai, S., … Ueda, S. (2018). Variaciones anatómicas del Herophili torcular: estudio macroscópico y aspectos clínicos. Anat. Sci. Int., 93, 464–468. https://doi.org/10.1007/s12565-018-0436-z</td>
+    <td>Matsuda, W., Sonomura, T., Honma, S., Ohno, S., Goto, T., Hirai, S., Itoh, M., Honda, Y., Fujieda, H., Udagawa, J., Takano, S., Fujiyama, F., Ueda, S. (2018). Variaciones anatómicas del Herophili torcular: estudio macroscópico y aspectos clínicos. Anat. Sci. Int., 93 (4), 464–468. https://doi.org/10.1007/s12565-018-0436-z</td>
+  </tr>
+  <tr>
+    <td>APA 7 incluye nuevos ejemplos de sitios de redes sociales, como Instagram, Twitter, Facebook y Reddit.</td>
+    <td>No soportado</td>
+    <td>National Book Foundation [@nationalbook]. (28 de Octubre de 2019). #NBAwards Finalists @sarahmbroom and Albert Woodfox will be at the @LABookFest this weekend! [Tweet]. Twitter. https://twitter.com/nationalbook/status/1188898728742047744</td>
+  </tr>
+  <tr>
+    <td>Según APA 7, todos los artículos de revistas deben incluir un número de edición. Antes de esta edición, solo se agregaba un número de publicación si la revista paginaba cada publicación comenzando con 1. Ahora, se deben agregar todos los números de publicación, a menos que la revista o la base de datos no los asignen en absoluto. En ese caso omita este elemento.</td>
+    <td>Plessis, T. du. (2006). De la educación superior monolingüe a la bilingüe: el reposicionamiento de universidades históricamente afrikáans-medianas en Sudáfrica. Language Policy, 5, 87–113. https://doi.org/10.1007/s10993-005-5627-5</td>
+    <td>Plessis, T. du. (2006). De la educación superior monolingüe a la bilingüe: el reposicionamiento de universidades históricamente afrikáans-medianas en Sudáfrica. Language Policy, 5(1), 87–113. https://doi.org/10.1007/s10993-005-5627-5</td>
+  </tr>
+  
+</table>
+
+
+
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

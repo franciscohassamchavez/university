@@ -1,0 +1,168 @@
+<template>
+  <div class="page" data-name="home">
+    <!-- Top Navbar -->
+    <div class="navbar navbar-large">
+      <div class="navbar-bg"></div>
+      <div class="navbar-inner">
+        <div class="left">
+          <a href="#" class="link icon-only panel-open" data-panel="left">
+            <i class="icon f7-icons if-not-md">menu</i>
+            <i class="icon material-icons if-md">menu</i>
+          </a>
+        </div>
+        <div class="title sliding">PROYECTO MODELOS PROBABILISTAS</div>
+        <div class="right">
+          <a href="#" class="link icon-only panel-open" data-panel="right">
+            <i class="icon f7-icons if-not-md">menu</i>
+            <i class="icon material-icons if-md">menu</i>
+          </a>
+        </div>
+        <div class="title-large">
+          <div class="title-large-text">PROYECTO MODELOS PROBABILISTAS</div>
+        </div>
+      </div>
+    </div>
+    <!-- Toolbar-->
+    <div class="toolbar toolbar-bottom">
+      <div class="toolbar-inner">
+        <a href="https://www.fie.umich.mx" class="link external">LINK FIE</a>
+        <a href="https://classroom.google.com/u/1/c/NjIxNjc1NDQ0MzMx" class="link external">Classroom Modelos Probablistas</a>
+      </div>
+    </div>
+    <!-- Scrollable page content-->
+    <div class="page-content">
+      <div class="block">
+        <p>En esta webapp se alojarán los contenidos desarrollados en la materia de modelos probabilistas.</p>
+
+        
+      </div>
+      <div class="block-title">TEMAS</div>
+      <div class="list list-strong inset list-dividers-ios">
+        <ul>
+          <li>
+            <a href="/about/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">ERP</div>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/about2/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">VOI</div>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/about3/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">RAZONAMIENTO</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about4/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">APA</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about5/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">VARIABLES NOMINALES</div>
+              </div>
+            </a>
+          </li>
+
+           <li>
+            <a href="/about6/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">RAZONAMIENTO PROBABILISTA EN EL TIEMPO</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about7/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">TOMA DE DECISIONES SECUENCIALES</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about8/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">DECISIONES SENCILLAS Y COMPLEJAS</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about9/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">ANALISIS DE DECISION</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about10/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">BOOTSTRAPPING</div>
+              </div>
+            </a>
+          </li>
+
+           <li>
+            <a href="/about11/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">BUSINESS INTELIGENCE</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about12/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">TEORIA DE LA UTILIDAD</div>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="/about13/" class="item-content item-link">
+              <div class="item-inner">
+                <div class="item-title">MODELOS OCULTOS DE MARKOV</div>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+      <div class="block-title">Modals</div>
+      <div class="block grid grid-cols-2 grid-gap">
+        <a href="#" class="button button-fill popup-open" data-popup="#my-popup">Razonamiento Probabilista</a>
+        <a href="#" class="button button-fill popup-open" data-popup="#my-popup2">Razonamiento Probabilista2</a>
+      </div>
+
+     <div class="block-title">Paneles</div>
+      <div class="block grid grid-cols-2 grid-gap">
+        <a href="#" class="button button-fill panel-open" data-panel="left">Panel Izquierdo</a>
+        <a href="#" class="button button-fill panel-open" data-panel="right">Datos</a>
+      </div>
+
+     
+    </div>
+  </div>
+</template>
+<script>
+export default () => {
+  return $render;
+}
+</script>
+

@@ -1,0 +1,104 @@
+
+<head>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dbe4e8;
+}
+
+.center {
+ text-align: center
+}
+
+</style>
+</head>
+
+<template>
+<div class="page" data-name="about4">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">DC V DS</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">DS VS DC</div>
+    <div class="block">
+
+      <h2 style="text-align:center">TOMA DE DECISIONES SENCILLAS Y COMPLEJAS</h2>
+      <table>
+  <tr>
+   <th style="text-align:center">ASPECTO</th>
+	<th style="text-align:center">SENCILLAS</th>
+	<th style="text-align:center">COMPLEJAS</th>
+  </tr>
+
+  <tr>
+    <td>Definición</td>
+    <td>Decisiones que requieren poco análisis y reflexión, a menudo relacionadas con situaciones cotidianas.
+</td>
+    <td>Decisiones que implican un análisis profundo y a menudo se relacionan con situaciones únicas o infrecuentes.
+</td>
+  </tr>
+
+  <tr>
+    <td>Factores Involucrados
+</td>
+    <td>Pocos factores, a menudo claros y definidos.
+</td>
+    <td>Múltiples factores, a menudo con variables interconectadas y cambiantes.
+</td>
+  </tr>
+
+  <tr>
+    <td>Tiempo de Resolución
+</td>
+    <td>Rápido, a menudo instantáneo.
+</td>
+    <td>Lento, requiere tiempo para analizar y considerar diferentes opciones.
+</td>
+  </tr>
+
+  <tr>
+    <td>Habilidades Necesarias
+</td>
+    <td>Toma de decisiones básica, rapidez.
+
+</td>
+    <td>Pensamiento crítico, análisis, evaluación de riesgos, planificación.
+
+</td>
+  </tr>
+  
+</table>
+
+
+
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

@@ -1,0 +1,65 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">PLANIFICACIÓN DE RECURSOS EMPRESARIALES</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">PLANIFICACIÓN DE RECURSOS EMPRESARIALES</div>
+    <div class="block">
+
+      <p>La planificación de recursos empresariales (ERP) hace referencia a un tipo de
+software utilizado por las organizaciones para administrar sus operaciones diarias,
+abarcando áreas como contabilidad, compras, gestión de proyectos, gestión de
+riesgos, cumplimiento y operaciones en la cadena de suministro. Además de esto,
+una suite de ERP completa incluye software para la gestión del rendimiento
+empresarial, que ayuda en la planificación, presupuestación, predicción e informes
+sobre los resultados financieros de la organización. Estos sistemas ERP integran
+una variedad de procesos comerciales y facilitan la transferencia de datos entre
+ellos. Al recopilar datos transaccionales compartidos desde diversas fuentes
+dentro de una organización, los sistemas ERP eliminan la redundancia de datos y
+establecen una fuente única y confiable de información.</p>
+
+<div class="container">
+        <div class="frame">
+            <img src="/ERP.png" alt="Descripcion" width="800" height="600"/>
+        </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+    </style>

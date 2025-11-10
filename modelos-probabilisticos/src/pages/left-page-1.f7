@@ -1,0 +1,30 @@
+<template>
+<div class="page">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">FORMATO APA7</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block block-strong">
+      <p>EL FORMATO APA DE SÉPTIMA EDICIÓN ES UN ESTILO DE
+CITACIÓN QUE SE UTILIZA EN TRABAJOS ACADÉMICOS Y
+CIENTÍFICOS PARA DAR CRÉDITO A LAS FUENTES UTILIZADAS.
+ESTA EDICIÓN SE COMENZÓ A UTILIZAR EN EL SEMESTRE DE
+PRIMAVERA DE 2020</p>
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

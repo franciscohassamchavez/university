@@ -1,0 +1,57 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">ANALISIS DE DECISION</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">ANALISIS DE DECISION</div>
+    <div class="block">
+
+      <p>El análisis de decisiones en el ámbito empresarial o de negocios se refiere a un proceso en el cual se evalúan diferentes opciones o alternativas disponibles para tomar una decisión informada. Este proceso implica analizar y comparar los posibles cursos de acción teniendo en cuenta varios factores, como costos, beneficios, riesgos y objetivos.</p>
+
+      <p>En otras palabras, es un método que ayuda a las empresas a tomar decisiones más acertadas al considerar de manera sistemática los pros y los contras de cada opción. El objetivo principal es seleccionar la alternativa que maximice los beneficios o se alinee mejor con los objetivos de la empresa. El análisis de decisiones utiliza herramientas y técnicas como el análisis de costo-beneficio, el análisis de riesgo y el análisis de sensibilidad para facilitar la toma de decisiones efectivas.</p>
+
+<div class="container">
+        <div class="frame">
+            <img src="/analisis.png" alt="Descripcion" width="800" height="600"/>
+        </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+    </style>

@@ -1,0 +1,26 @@
+<template>
+<div class="page">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">FRAMEWORK7</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block block-strong">
+      <p>Es un framework gratuito y de código abierto para desarrollar aplicaciones móviles, de escritorio o web con apariencia nativa. También es una herramienta de creación de prototipos indispensable para mostrar el prototipo de la aplicación en funcionamiento lo antes posible en caso de que sea necesario.</p>
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

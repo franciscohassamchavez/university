@@ -1,0 +1,35 @@
+<template>
+<div class="page" data-name="about6">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">RAZONAMIENTO PROBABILISTA EN EL TIEMPO</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">RAZONAMIENTO PROBABILISTA EN EL TIEMPO</div>
+    <div class="block">
+
+      <p>El progreso humano a lo largo de los tiempos se ha visto impulsado por el
+razonamiento probabilista. En diferentes ámbitos, desde tiempos ancestrales
+como el antiguo Grecia hasta las actuales aplicaciones tecnológicas como IA o
+decision-making systems, la importancia de emplear probabilidades radica tanto a
+tener claro cómo enfrentar eventos con cierto grado de imprevisibilidad así tareas
+que requieren información precisa antes decidir.</p>
+
+  
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

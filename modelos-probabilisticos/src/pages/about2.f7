@@ -1,0 +1,38 @@
+<template>
+<div class="page" data-name="about2">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">VALOR DE LA INFORMACIÓN</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">VALOR DE LA INFORMACIÓN</div>
+    <div class="block">
+      <p>El valor de la información (VoI) es una medida del potencial beneficio de
+información adicional ante la incertidumbre. Es un método de análisis de
+decisiones que se puede utilizar para cuantificar los beneficios de invertir en la
+recopilación y análisis de información. El VoI se calcula comparando el valor
+esperado de la decisión tomada con información perfecta con el valor esperado de
+la decisión tomada con el conjunto de información actual. Un análisis del valor de
+la información (VOI) proporciona una evaluación formal del valor de la
+investigación, basada en el grado en que la información generada a través de la
+investigación mejoraría los beneficios esperados asociados con una decisión al
+reducir la incertidumbre que la rodea. Luego, este valor se puede comparar con el
+costo de adquirir la información para determinar si la investigación es
+potencialmente valiosa y valiosa de realizar.</p>
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

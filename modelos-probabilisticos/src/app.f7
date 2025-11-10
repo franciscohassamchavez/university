@@ -1,0 +1,226 @@
+
+<template>
+  <div id="app">
+
+
+    <!-- Left panel with cover effect -->
+    <div class="panel panel-left panel-cover dark panel-init" data-visible-breakpoint="960">
+      <div class="view view-init" data-name="left">
+        <div class="page">
+          <div class="navbar">
+            <div class="navbar-bg"></div>
+            <div class="navbar-inner sliding">
+              <div class="title">Hassam</div>
+            </div>
+          </div>
+          <div class="page-content">
+            <div class="block-title">PANEL IZQUIERDO</div>
+            <div class="list links-list">
+              <ul>
+                <li><a href="/left-page-1/">FORMATO APA7</a></li>
+                <li><a href="/left-page-2/">FRAMEWORK7</a></li>
+              </ul>
+            </div>
+            <div class="block-title">Tareas</div>
+            <div class="list links-list">
+              <ul>
+                <li>
+                  <a href="/about/" data-view=".view-main" class="panel-close">ERP</a>
+                </li>
+                <li>
+                  <a href="/about2/" data-view=".view-main" class="panel-close">VOI</a>
+                </li>
+
+                <li>
+                  <a href="/about3/" data-view=".view-main" class="panel-close">RAZONAMIENTO</a>
+                </li>
+
+                <li>
+                  <a href="/about4/" data-view=".view-main" class="panel-close">APA</a>
+                </li>
+
+                <li>
+                  <a href="/about5/" data-view=".view-main" class="panel-close">VARNOM</a>
+                </li>
+
+                 <li>
+                  <a href="/about6/" data-view=".view-main" class="panel-close">RAZONAMIENTO PROBABILISTA EN EL TIEMPO</a>
+                </li>
+
+                <li>
+                  <a href="/about7/" data-view=".view-main" class="panel-close">TOMA DE DECISIONES SECUENCIALES</a>
+                </li>
+
+                <li>
+                  <a href="/about8/" data-view=".view-main" class="panel-close">DECISIONES SENCILLAS Y COMPLEJAS</a>
+                </li>
+
+                <li>
+                  <a href="/about9/" data-view=".view-main" class="panel-close">ANALISIS DE DECISION</a>
+                </li>
+
+                <li>
+                  <a href="/about10/" data-view=".view-main" class="panel-close">BOOTSTRAPPING</a>
+                </li>
+
+                <li>
+                  <a href="/about11/" data-view=".view-main" class="panel-close">BUSINESS INTELLIGENCE</a>
+                </li>
+
+                 <li>
+                  <a href="/about12/" data-view=".view-main" class="panel-close">TEORIA DE LA UTILIDAD</a>
+                </li>
+
+                <li>
+                  <a href="/about13/" data-view=".view-main" class="panel-close">MODELOS OCULTOS DE MARKOV</a>
+                </li>
+              
+
+              
+                <li>
+                  <a href="#" data-view=".view-main" class="back panel-close">Regresar en el historial</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right panel with reveal effect-->
+    <div class="panel panel-right panel-reveal dark">
+      <div class="view">
+        <div class="page">
+          <div class="navbar">
+            <div class="navbar-bg"></div>
+            <div class="navbar-inner">
+              <div class="title">Datos</div>
+            </div>
+          </div>
+          <div class="page-content">
+            <div class="block">
+              <p>-Profesor: M.I. Jose Manuel Zaragoza Ruiz</p>
+              <p>-Materia: Modelos Probabilistas</p>
+              <p>-Alumno: Francisco Hassam Chávez Barboza</p>
+              <p>-Matricula: 1903709a</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Your main view, should have "view-main" class -->
+    <div class="view view-main view-init safe-areas" data-url="/"></div>
+
+
+    <!-- Popup -->
+    <div class="popup" id="my-popup">
+      <div class="view">
+        <div class="page">
+          <div class="navbar">
+            <div class="navbar-bg"></div>
+            <div class="navbar-inner">
+              <div class="title">Razonamiento Probabilista</div>
+              <div class="right">
+                <a href="#" class="link popup-close">Cerrar</a>
+              </div>
+            </div>
+          </div>
+          <div class="page-content">
+            <div class="block">
+              <p>HOLA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popup2 -->
+    <div class="popup" id="my-popup2">
+      <div class="view">
+        <div class="page">
+          <div class="navbar">
+            <div class="navbar-bg"></div>
+            <div class="navbar-inner">
+              <div class="title">Razonamiento Probabilista</div>
+              <div class="right">
+                <a href="#" class="link popup-close">Cerrar</a>
+              </div>
+            </div>
+          </div>
+          <div class="page-content">
+            <div class="block">
+              <p>HOLA2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div class="login-screen" id="my-login-screen">
+      <div class="view">
+        <div class="page">
+          <div class="page-content login-screen-content">
+            <div class="login-screen-title">Login</div>
+            <div class="list">
+              <ul>
+                <li class="item-content item-input">
+                  <div class="item-inner">
+                    <div class="item-title item-label">Username</div>
+                    <div class="item-input-wrap">
+                      <input type="text" name="username" placeholder="Your username" value="${username}" @input="${updateUsername}"/>
+
+                    </div>
+                  </div>
+                </li>
+                <li class="item-content item-input">
+                  <div class="item-inner">
+                    <div class="item-title item-label">Password</div>
+                    <div class="item-input-wrap">
+                      <input type="password" name="password" placeholder="Your password" value="${password}" @input="${updatePassword}"/>
+
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="list">
+              <ul>
+                <li>
+                  <a href="#" class="item-link list-button login-button" @click="${alertLoginData}">Sign In</a>
+
+                </li>
+              </ul>
+              <div class="block-footer">Some text about login information.<br/>Click "Sign In" to close Login Screen</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</template>
+<script>
+  export default (props, { $f7, $update }) => {
+    // Login screen demo data
+    let username = '';
+    let password = '';
+
+    const updateUsername = (e) => {
+      username = e.target.value;
+      $update();
+    }
+    const updatePassword = (e) => {
+      password = e.target.value;
+      $update();
+    }
+    const alertLoginData = () => {
+      $f7.dialog.alert('Username: ' + username + '<br/>Password: ' + password, () => {
+        $f7.loginScreen.close();
+      });
+    }
+
+    return $render;
+  }
+</script>

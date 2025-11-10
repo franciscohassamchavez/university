@@ -1,0 +1,62 @@
+<template>
+
+
+
+
+<div class="page" data-name="about">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">BOOTSTRAPPING</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">BOOTSTRAPPING</div>
+    <div class="block">
+
+      <p>El "bootstrapping" en el ámbito de gestión empresarial se refiere a una estrategia en la cual una empresa busca financiar y desarrollar su negocio con recursos limitados o propios en lugar de depender en gran medida de financiamiento externo, como inversionistas o préstamos bancarios.</p>
+
+      <p>En otras palabras, el bootstrapping implica que la empresa se autofinancia en la medida de lo posible, utilizando sus propios ingresos, ahorros y recursos disponibles para crecer y operar. Esto puede incluir reinvertir los beneficios obtenidos en el negocio en lugar de distribuirlos entre los accionistas, minimizar los gastos innecesarios y buscar formas creativas de generar ingresos adicionales.</p>
+
+      <p>El bootstrapping es una estrategia comúnmente empleada por nuevas empresas y emprendedores que desean mantener un mayor control sobre su negocio y evitar la dilución de la propiedad al evitar la financiación externa. Aunque puede ser un desafío, puede ayudar a las empresas a ser más independientes y sostenibles a largo plazo.</p>
+
+
+
+
+<div class="container">
+        <div class="frame">
+            <img src="/boots.png" alt="Descripcion" width="800" height="600"/>
+        </div>
+</div>
+
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>
+
+<style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .frame {
+            border: 10px solid #333;
+            padding: 10px;
+            border-radius: 15px;
+            border-color:#72A0C1;
+        }
+    </style>

@@ -1,0 +1,89 @@
+#include <WiFi.h>
+#include <WebServer.h>
+
+//Configura los datos de Wi-Fi
+const char* ssid = "Hassam"; 
+const char* password = "elvisyyoyo";  
+
+//Configurar el pin del LED
+const int pinLed = 2;  //Pin donde está conectado el LED
+
+WebServer server(80);  //Crear un servidor en el puerto 80
+
+//Niveles de brillo
+const int brilloAlto = 255;  //100% brillo
+const int brilloBajo = 76;   //30% brillo
+int brilloActual = 0;        //Estado actual del brillo
+
+void setup() {
+  //Iniciar la comunicación serie
+  Serial.begin(115200);
+
+  //Conecta el ESP32 a la red Wi-Fi
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Conectando a WiFi...");
+  }
+
+  //Mostrar la IP en el monitor serie
+  Serial.println("Conexión WiFi establecida");
+  Serial.print("Dirección IP: ");
+  Serial.println(WiFi.localIP());
+
+  //Configurar el pin del LED como salida
+  pinMode(pinLed, OUTPUT);
+  analogWrite(pinLed, 0);  //Iniciar con el LED apagado
+
+  //Configurar las rutas del servidor
+  server.on("/", HTTP_GET, handleRoot);            //Ruta para la página principal
+  server.on("/on", HTTP_GET, handleLedOn);         //Ruta para encender el LED
+  server.on("/off", HTTP_GET, handleLedOff);       //Ruta para apagar el LED
+  server.on("/brighter", HTTP_GET, handleBrighter); //Ruta para subir el brillo
+  server.on("/dimmer", HTTP_GET, handleDimmer);     //Ruta para bajar el brillo
+
+  //Iniciar el servidor
+  server.begin();
+}
+
+void loop() {
+  //Escuchar las solicitudes entrantes
+  server.handleClient();
+}
+
+//Página principal
+void handleRoot() {
+  server.send(200, "text/html", "<html><body><h1>Control de LED</h1>"
+                                "<a href='/on'>Encender LED</a><br>"
+                                "<a href='/off'>Apagar LED</a><br>"
+                                "<a href='/brighter'>Subir Brillo</a><br>"
+                                "<a href='/dimmer'>Bajar Brillo</a></body></html>");
+}
+
+//Manejador para encender el LED al brillo bajo
+void handleLedOn() {
+  brilloActual = brilloAlto;
+  analogWrite(pinLed, brilloActual);
+  server.send(200, "text/html", "<html><body><h1>LED Encendido</h1><a href='/off'>Apagar LED</a></body></html>");
+}
+
+//Manejador para apagar el LED
+void handleLedOff() {
+  brilloActual = 0;
+  analogWrite(pinLed, brilloActual);
+  server.send(200, "text/html", "<html><body><h1>LED Apagado</h1><a href='/on'>Encender LED</a></body></html>");
+}
+
+//Manejador para el brillo al 100%
+void handleBrighter() {
+  brilloActual = brilloAlto;
+  analogWrite(pinLed, brilloActual);
+  server.send(200, "text/html", "<html><body><h1>Brillo Subido al 100%</h1><a href='/dimmer'>Bajar Brillo</a></body></html>");
+}
+
+//Manejador para bajar el brillo al 30%
+void handleDimmer() {
+  brilloActual = brilloBajo;
+  analogWrite(pinLed, brilloActual);
+  server.send(200, "text/html", "<html><body><h1>Brillo Bajado al 30%</h1><a href='/brighter'>Subir Brillo</a></body></html>");
+}

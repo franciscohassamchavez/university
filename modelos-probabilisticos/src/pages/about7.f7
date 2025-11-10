@@ -1,0 +1,30 @@
+<template>
+<div class="page" data-name="about7">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">TOMA DE DECISIONES SECUENCIALES</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">TOMA DE DECISIONES SECUENCIALES</div>
+    <div class="block">
+
+      <p>La toma de decisiones secuencial describe una situación en la que quien toma las decisiones (DM) realiza observaciones sucesivas de un proceso antes de tomar una decisión final. El objetivo de la toma de decisiones secuencial es encontrar una regla de detención que optimice la decisión en términos de minimizar las pérdidas o maximizar las ganancias, incluidos los costos de observación.</p>
+
+  
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

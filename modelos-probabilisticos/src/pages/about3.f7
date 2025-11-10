@@ -1,0 +1,27 @@
+<template>
+<div class="page" data-name="about2">
+  <div class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner sliding">
+      <div class="left">
+        <a href="#" class="link back">
+          <i class="icon icon-back"></i>
+          <span class="if-not-md">Back</span>
+        </a>
+      </div>
+      <div class="title">RAZONAMIENTO</div>
+    </div>
+  </div>
+  <div class="page-content">
+    <div class="block-title">RAZONAMIENTO</div>
+    <div class="block">
+      <p>El razonamiento y la inferencia probabilísticos pueden considerarse enfoques basados ​​en el supuesto de que las variables de decisión obedecen a algunas distribuciones de probabilidad y los datos se extraen de ciertas distribuciones de probabilidad. Es una forma de representación del conocimiento en la que se utiliza el concepto de probabilidad para indicar el grado de incertidumbre del conocimiento.</p>
+    </div>
+  </div>
+</div>
+</template>
+<script>
+export default () => {
+  return $render;
+};
+</script>

@@ -1,0 +1,153 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "slots": [],
+          "name": "HelloWorldIntent",
+          "samples": [
+            "hola",
+            "como estás",
+            "di hola mundo",
+            "di hola",
+            "hola mundo"
+          ]
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "slots": [],
+          "name": "RutinaDiaria",
+          "samples": [
+            "cual es mi rutina",
+            "cuál es mi rutina",
+            "cuál es mi siguiente actividad",
+            "cuál es la siguiente tarea",
+            "que sigue en mi día",
+            "qué tengo que hacer ahora",
+            "qué debo hacer ahora",
+            "cuál es mi rutina de hoy"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "Abrumado",
+          "samples": [
+            "quiero relajarme",
+            "me siento ansioso",
+            "ayuda para relajarme",
+            "necesito relajarme",
+            "estoy abrumado"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "Jhoana",
+          "samples": [
+            "dile hola a jhoana",
+            "saluda a mi amor",
+            "Dile hola a mi amor"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "EncenderLed",
+          "samples": [
+            "Luz encendida",
+            "Prende la luz",
+            "Enciende la luz"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "ApagarLed",
+          "samples": [
+            "Luz apagada",
+            "Apaga la luz"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "SubirBrillo",
+          "samples": [
+            "Brillo arriba",
+            "Subir brillo",
+            "Sube el brillo"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "BajarBrillo",
+          "samples": [
+            "Brillo abajo",
+            "Bajar el brillo",
+            "Baja el brillo"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "MeditacionEnojo",
+          "samples": [
+            "Me siento molesto",
+            "Estoy molesto",
+            "Estoy furioso",
+            "Ayuda estoy enojado",
+            "Me siento enojado",
+            "Estoy enojado"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "animal",
+              "type": "AMAZON.Animal"
+            }
+          ],
+          "name": "JuegoSonidos",
+          "samples": [
+            "Jueguemos a los animales",
+            " {animal}",
+            "Es un {animal}",
+            "Juego de animales",
+            "Juego animales",
+            "Sonidos de animales",
+            "Juego de sonidos",
+            "Juguemos a los sonidos"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "SonidoOlas",
+          "samples": [
+            "reproduce sonidos relajantes de olas",
+            "sonidos relajantes de olas",
+            "quiero escuachar sonidos relajantes de olas",
+            "quiero esuchar olas",
+            "reproduce olas",
+            "Sonidos de olas"
+          ]
+        }
+      ],
+      "types": [],
+      "invocationName": "proyecto discapacidad"
+    }
+  }
+}
